@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Análise LGPD</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #2b2b2b;
+            color: #d3d3d3;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #cfa833;
+            color: #2b2b2b;
+            padding: 20px;
+            text-align: center;
+        }
+
+        main {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 20px;
+            background-color: #3a3a3a;
+            border-radius: 10px;
+        }
+
+        h1{
+            color: #3a3a3a;
+        }
+
+        h2, h3{
+            color: #cfa833;
+        }
+
+        .exemplo {
+            background-color: #4a4a4a;
+            border-left: 5px solid #cfa833;
+            padding: 15px 20px;
+            margin: 20px 0;
+            border-radius: 5px;
+        }
+
+        .artigo {
+            color: #cfa833;
+            font-weight: bold;
+        }
+
+        .resultado {
+            margin-top: 10px;
+            padding: 10px;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        .sim {
+            color: #00ff99;
+        }
+
+        .nao {
+            color: #ff5555;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        th,
+        td {
+            border: 1px solid #d3d3d3;
+            padding: 10px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #cfa833;
+            color: #2b2b2b;
+        }
+
+        td {
+            background-color: #4a4a4a;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+            border-top: 1px solid #d3d3d3;
+            color: #d3d3d3;
+        }
+
+        .detalhes {
+            margin-top: 10px;
+            padding: 10px;
+            background-color: #3f3f3f;
+            border-left: 3px solid #cfa833;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Análise de exemplos LGPD</h1>
+    </header>
+
+    <main>
+        <h2>Exemplo 1: Compra de remédio com muitos dados</h2>
+        <div class="exemplo">
+            <p><strong>Descrição:</strong> O atendente pede CPF, endereço, nome da mãe, nome do papagaio e biometria
+                para dar 5% de desconto.</p>
+            <p class="resultado nao">Não está de acordo com a LGPD</p>
+            <p><strong>Análise:</strong> A coleta de dados é excessiva e sem necessidade para a finalidade de compra e
+                desconto.</p>
+            <p class="artigo">
+                Artigos aplicáveis: Art. 6º III (necessidade), Art. 6º I (finalidade)
+            </p>
+        </div>
+
+        <h2>Exemplo 2: Aplicativo de lanterna solicitando dados que não fazem sentido</h2>
+        <div class="exemplo">
+            <p>O app de lanterna pede acesso à lista de contatos, galeria de fotos e
+                microfone.</p>
+            <p class="resultado nao">Não está de acordo com a LGPD</p>
+            <p><strong>Análise:</strong> O aplicativo solicita dados sem relação com sua função.</p>
+            <p class="artigo">
+                Artigos aplicáveis: Art. 6º I (finalidade), Art. 6º III (necessidade), Art. 7º I (consentimento)
+            </p>
+        </div>
+
+        <h2>Exemplo 3: Compra de camiseta online com uso de email</h2>
+        <div class="exemplo">
+            <p>O site pede o e-mail para enviar código de rastreio e nota fiscal. O usuário
+                consente.</p>
+            <p class="resultado sim">Está de acordo com a LGPD</p>
+            <p><strong>Análise:</strong> A coleta é limitada e tem consentimento informado.</p>
+            <p class="artigo">
+                Artigos aplicáveis: Art. 6º I (finalidade), Art. 6º III (necessidade), Art. 7º I (consentimento)
+            </p>
+        </div>
+
+        <h2>Resumo dos exemplos</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Exemplo</th>
+                    <th>LGPD</th>
+                    <th>Justificativa</th>
+                    <th>Artigos aplicáveis</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1. Remédio</td>
+                    <td>❌ Não</td>
+                    <td>Coleta excessiva de dados sem necessidade</td>
+                    <td>Art. 6º I e III</td>
+                </tr>
+                <tr>
+                    <td>2. App lanterna</td>
+                    <td>❌ Não</td>
+                    <td>Dados solicitados sem relação com a função do app</td>
+                    <td>Art. 6º I e III</td>
+                </tr>
+                <tr>
+                    <td>3. Camiseta online</td>
+                    <td>✅ Sim</td>
+                    <td>Dados limitados, consentimento informado</td>
+                    <td>Art. 6º I e III, Art. 7º I</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="detalhes">
+            <p><strong>Conclusão Geral:</strong> A LGPD exige que os dados coletados sejam proporcionais, necessários e
+                utilizados apenas para a finalidade informada.</p>
+        </div>
+    </main>
+
+    <footer>
+        Trabalho de Análise de Exemplos segundo a LGPD
+    </footer>
+</body>
+
+</html>
